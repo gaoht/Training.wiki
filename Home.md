@@ -14,8 +14,8 @@
 
 ## 扩展
 1. 团队协作工具
-    a. MVN
-    b. git
+    * MVN
+    * git
 2. ER图，类图，框架设计 DOMAIN模型 
 3. 大型应用部署架构
 4. 服务运维
@@ -27,7 +27,3 @@
     * 数据库，Http，Servlet，JDBC 2天
     * Spring Mybatis 1天
     * 穿插扩展内容 2天
-
-
-	
-
