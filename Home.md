@@ -6,7 +6,7 @@
     * **反射**
     * **多线程 并发**
     * **IO**
-1. 数据库 Mysql，Sql
+1. 数据库 Mysql，Sql 
 2. Http基础简介 
 3. Servlet 
 4. JDBC 
@@ -21,5 +21,13 @@
 4. 服务运维
 5. JS基础 网页开发框架 
     
+## 说明
+1. 时间 预期6天以上
+    * java基础 1天
+    * 数据库，Http，Servlet，JDBC 2天
+    * Spring Mybatis 1天
+    * 穿插扩展内容 2天
+
+
 	
 
